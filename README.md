@@ -2,7 +2,7 @@
 
 DJ set building and crowd reading agents.
 
-Part of the POFI ecosystem by Cyclone / DJ LOPZY. One ecosystem for DJ, producer and radio.
+Part of the POFI ecosystem by POFI STUDIO / DJ LOPZY. One ecosystem for DJ, producer and radio.
 
 ## Agents
 
